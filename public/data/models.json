@@ -1,0 +1,176 @@
+[
+  {
+    "id": "deepseek-ai/DeepSeek-R1",
+    "author": "deepseek-ai",
+    "name": "DeepSeek-R1",
+    "pipeline_tag": "text-generation",
+    "likes": 11240,
+    "downloads": 3890420,
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+    "last_synced": "2026-12-27",
+    "headline": "Open-weight reasoning powerhouse for complex engineering, math, and financial analysis.",
+    "summary": "DeepSeek-R1 pairs reinforcement-learning reasoning chains with permissive open weights, enabling US and UK teams to self-host frontier-grade analysis without per-token vendor lock-in. It excels at multi-step debugging, policy synthesis, and structured technical problem solving where auditable chain-of-thought output matters.",
+    "best_use_cases": [
+      "Automated code review, root-cause debugging, and architecture design reviews",
+      "Contract clause comparison and regulatory compliance checks for UK/US fintech",
+      "Financial modeling, SQL generation, and quantitative research memo drafting",
+      "Internal developer documentation Q&A with private VPC data residency"
+    ],
+    "pros": [
+      "Matches proprietary reasoning models on math, coding, and analytical benchmarks",
+      "MIT-licensed weights allow commercial deployment and fine-tuning",
+      "Full data residency when self-hosted inside AWS, GCP, or on-premise clusters"
+    ],
+    "limitations": [
+      "Full 671B parameter model requires substantial multi-GPU VRAM to serve at low latency",
+      "Reasoning traces add latency and token overhead for simple classification tasks"
+    ],
+    "faq_q": "Can a startup run DeepSeek-R1 cheaply without an 8xH100 cluster?",
+    "faq_a": "Yes. Most startups start with the distilled 32B or 70B variants on rented single-node GPUs or use serverless inference providers charging per token while retaining easy migration to self-hosted weights."
+  },
+  {
+    "id": "black-forest-labs/FLUX.1-dev",
+    "author": "black-forest-labs",
+    "name": "FLUX.1-dev",
+    "pipeline_tag": "text-to-image",
+    "likes": 9420,
+    "downloads": 2180350,
+    "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+    "last_synced": "2026-12-27",
+    "headline": "Studio-grade image generation with reliable typography and prompt adherence.",
+    "summary": "FLUX.1-dev delivers photorealistic product scenes, crisp hand anatomy, and accurate embedded text directly from natural-language prompts. Its open-weight architecture supports custom LoRA fine-tuning so brand and e-commerce teams can enforce consistent lighting, packaging, and visual identity at scale.",
+    "best_use_cases": [
+      "On-demand e-commerce product mockups and seasonal campaign variations",
+      "Editorial hero visuals and social creative testing for growth teams",
+      "Game concept art, architectural pre-visualization, and storyboard frames",
+      "Custom brand LoRA pipelines ensuring strict color and layout fidelity"
+    ],
+    "pros": [
+      "Accurate text rendering inside generated posters, packaging, and UI mockups",
+      "Strong prompt adherence reduces manual regeneration cycles",
+      "Mature ecosystem of open LoRAs, ControlNets, and ComfyUI workflows"
+    ],
+    "limitations": [
+      "Non-commercial license on FLUX.1-dev weights requires commercial licensing or FLUX.1-schnell for direct production sales",
+      "High-resolution generation takes longer than lightweight diffusion models"
+    ],
+    "faq_q": "Is FLUX.1-dev licensed for commercial marketing assets?",
+    "faq_a": "The dev weights carry a non-commercial license. Teams shipping commercial creative should license directly through Black Forest Labs or deploy the Apache 2.0 FLUX.1-schnell checkpoint."
+  },
+  {
+    "id": "meta-llama/Llama-3.3-70B-Instruct",
+    "author": "meta-llama",
+    "name": "Llama-3.3-70B-Instruct",
+    "pipeline_tag": "text-generation",
+    "likes": 2840,
+    "downloads": 1420500,
+    "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+    "last_synced": "2026-12-27",
+    "headline": "Reliable enterprise workhorse delivering 405B-class quality in a 70B footprint.",
+    "summary": "Llama-3.3-70B-Instruct is built for production instruction following, structured JSON extraction, and tool calling across multilingual teams. With broad cloud marketplace support and quantized serving optimizations, it remains the default open-weight baseline for customer support automation and internal copilots.",
+    "best_use_cases": [
+      "Customer support ticket triage, draft replies, and knowledge-base retrieval",
+      "Structured JSON extraction from invoices, RFPs, and CRM transcripts",
+      "Multilingual product localization across English, French, German, and Spanish",
+      "Agentic tool-calling workflows integrated with internal REST APIs"
+    ],
+    "pros": [
+      "Runs smoothly on 2xH100 or quantized 80GB single-GPU instances for predictable cost",
+      "Strong tool-calling reliability and low hallucination rates in RAG setups",
+      "Battle-tested inference support across vLLM, TGI, Bedrock, and Azure AI"
+    ],
+    "limitations": [
+      "Text-only modality; lacks native image or audio understanding",
+      "Custom Llama license restricts organizations exceeding 700M monthly active users without separate approval"
+    ],
+    "faq_q": "When should teams choose Llama-3.3-70B over a smaller 8B model?",
+    "faq_a": "Choose 70B when your workflow involves nuanced tone, complex multi-step tool calling, or high-stakes extraction where accuracy outweighs marginal GPU cost savings."
+  },
+  {
+    "id": "openai/whisper-large-v3-turbo",
+    "author": "openai",
+    "name": "whisper-large-v3-turbo",
+    "pipeline_tag": "automatic-speech-recognition",
+    "likes": 2610,
+    "downloads": 2945000,
+    "url": "https://huggingface.co/openai/whisper-large-v3-turbo",
+    "last_synced": "2026-12-27",
+    "headline": "High-speed multilingual speech transcription at a fraction of legacy latency.",
+    "summary": "By pruning the decoder layers from 32 down to 4 while preserving Whisper Large v3's encoder, the turbo variant transcribes meetings, podcasts, and support calls up to 8x faster with near-identical word accuracy. Teams run it locally or on modest GPUs to keep sensitive voice recordings strictly inside their own infrastructure.",
+    "best_use_cases": [
+      "Private sales call and customer support transcription for compliance-heavy sectors",
+      "Automated podcast, webinar, and keynote subtitle generation in 99 languages",
+      "Voice-to-ticket pipelines capturing field engineering notes hands-free",
+      "Batch audio indexing to make historical recordings searchable inside internal tools"
+    ],
+    "pros": [
+      "Dramatically lower inference cost and latency compared to full Whisper Large v3",
+      "Handles British, American, and regional accents reliably in noisy environments",
+      "MIT license supports unrestricted commercial SaaS embedding"
+    ],
+    "limitations": [
+      "Optimized for transcription rather than direct speech-to-English translation",
+      "Requires pairing with a separate diarization model like pyannote for speaker labels"
+    ],
+    "faq_q": "Does Whisper Large v3 Turbo replace speaker diarization?",
+    "faq_a": "No. It outputs accurate timestamped text, so pair it with a lightweight diarization library if you need per-speaker labels for meeting minutes or call analytics."
+  },
+  {
+    "id": "microsoft/Phi-4",
+    "author": "microsoft",
+    "name": "Phi-4",
+    "pipeline_tag": "text-generation",
+    "likes": 2180,
+    "downloads": 915200,
+    "url": "https://huggingface.co/microsoft/Phi-4",
+    "last_synced": "2026-12-27",
+    "headline": "Compact 14B model engineered for fast, low-cost reasoning on single GPUs.",
+    "summary": "Trained heavily on curated synthetic textbook and reasoning datasets, Phi-4 punches well above its 14-billion-parameter class in STEM reasoning, summarization, and structured output tasks. It is ideal for cost-sensitive startups, edge deployments, and high-volume batch processing where 70B inference budgets do not pencil out.",
+    "best_use_cases": [
+      "High-volume document classification, tagging, and PII redaction pipelines",
+      "Local developer IDE assistants running on Apple Silicon or consumer GPUs",
+      "Automated data-cleaning scripts and synthetic QA dataset generation",
+      "Low-latency customer chat routing before escalating to larger models"
+    ],
+    "pros": [
+      "Fits comfortably on a single 24GB GPU or laptop at 4-bit quantization",
+      "Exceptionally low cost per million tokens for batch operations",
+      "MIT license removes legal friction for commercial product teams"
+    ],
+    "limitations": [
+      "Shorter 16K context window than competing 128K enterprise models",
+      "Narrower encyclopedic recall for obscure domain trivia without RAG grounding"
+    ],
+    "faq_q": "Can Phi-4 run locally on a MacBook Pro for private prototyping?",
+    "faq_a": "Yes. Quantized to 4-bit via Ollama or llama.cpp, Phi-4 uses roughly 9GB of unified memory and runs smoothly on Apple Silicon laptops with 16GB or more RAM."
+  },
+  {
+    "id": "Qwen/Qwen2.5-VL-72B-Instruct",
+    "author": "Qwen",
+    "name": "Qwen2.5-VL-72B-Instruct",
+    "pipeline_tag": "image-to-text",
+    "likes": 1940,
+    "downloads": 682100,
+    "url": "https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct",
+    "last_synced": "2026-12-27",
+    "headline": "Multimodal vision-language leader for document OCR, charts, and video QA.",
+    "summary": "Qwen2.5-VL-72B-Instruct interprets dense PDFs, handwritten forms, financial charts, UI screenshots, and long-form video clips with dynamic resolution scaling. Operations and finance teams use it to replace brittle template-based OCR pipelines with flexible JSON extraction across unpredictable layouts.",
+    "best_use_cases": [
+      "Automated invoice, receipt, and bill-of-lading extraction into ERP schemas",
+      "Chart, spreadsheet, and slide-deck summarization for executive briefings",
+      "Visual QA on UI screenshots and automated regression bug triage",
+      "Long-video indexing for retail operations, training, and quality inspections"
+    ],
+    "pros": [
+      "Superior accuracy on dense tables, multi-column layouts, and small embedded text",
+      "Native bounding-box grounding returns exact coordinates alongside extracted values",
+      "Dynamic resolution avoids wasting tokens on simple low-detail images"
+    ],
+    "limitations": [
+      "72B parameter footprint needs multi-GPU hardware unless using smaller 7B variant",
+      "Image token counts can grow quickly on high-DPI multi-page PDF batches"
+    ],
+    "faq_q": "How does Qwen2.5-VL compare to traditional OCR for messy invoices?",
+    "faq_a": "Traditional OCR returns raw text lines that break when table layouts shift. Qwen2.5-VL reads layout geometry visually and outputs normalized JSON fields directly in one pass."
+  }
+]
