@@ -1,0 +1,31 @@
+name: Autopilot AI Models Sync
+
+on:
+  schedule:
+    # Har Monday & Thursday 06:00 UTC par auto-run
+    - cron: "0 6 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install
+      - name: Sync Hugging Face & Generate AI Reviews
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SITE_URL: "https://ai-stack-radar.pages.dev"
+        run: npm run sync
+      - name: Commit updated data
+        run: |
+          git config user.name "AI Autopilot Bot"
+          git config user.email "autopilot@users.noreply.github.com"
+          git add public/data/models.json public/sitemap.xml public/robots.txt
+          git diff --staged --quiet || (git commit -m "chore: auto-sync trending AI models" && git push)
