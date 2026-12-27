@@ -1,40 +1,11 @@
 [
   {
-    "id": "deepseek-ai/DeepSeek-R1",
-    "author": "deepseek-ai",
-    "name": "DeepSeek-R1",
-    "pipeline_tag": "text-generation",
-    "likes": 11240,
-    "downloads": 3890420,
-    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-    "last_synced": "2026-12-27",
-    "headline": "Open-weight reasoning powerhouse for complex engineering, math, and financial analysis.",
-    "summary": "DeepSeek-R1 pairs reinforcement-learning reasoning chains with permissive open weights, enabling US and UK teams to self-host frontier-grade analysis without per-token vendor lock-in. It excels at multi-step debugging, policy synthesis, and structured technical problem solving where auditable chain-of-thought output matters.",
-    "best_use_cases": [
-      "Automated code review, root-cause debugging, and architecture design reviews",
-      "Contract clause comparison and regulatory compliance checks for UK/US fintech",
-      "Financial modeling, SQL generation, and quantitative research memo drafting",
-      "Internal developer documentation Q&A with private VPC data residency"
-    ],
-    "pros": [
-      "Matches proprietary reasoning models on math, coding, and analytical benchmarks",
-      "MIT-licensed weights allow commercial deployment and fine-tuning",
-      "Full data residency when self-hosted inside AWS, GCP, or on-premise clusters"
-    ],
-    "limitations": [
-      "Full 671B parameter model requires substantial multi-GPU VRAM to serve at low latency",
-      "Reasoning traces add latency and token overhead for simple classification tasks"
-    ],
-    "faq_q": "Can a startup run DeepSeek-R1 cheaply without an 8xH100 cluster?",
-    "faq_a": "Yes. Most startups start with the distilled 32B or 70B variants on rented single-node GPUs or use serverless inference providers charging per token while retaining easy migration to self-hosted weights."
-  },
-  {
     "id": "black-forest-labs/FLUX.1-dev",
     "author": "black-forest-labs",
     "name": "FLUX.1-dev",
     "pipeline_tag": "text-to-image",
-    "likes": 9420,
-    "downloads": 2180350,
+    "likes": 16401,
+    "downloads": 235939,
     "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
     "last_synced": "2026-12-27",
     "headline": "Studio-grade image generation with reliable typography and prompt adherence.",
@@ -56,6 +27,35 @@
     ],
     "faq_q": "Is FLUX.1-dev licensed for commercial marketing assets?",
     "faq_a": "The dev weights carry a non-commercial license. Teams shipping commercial creative should license directly through Black Forest Labs or deploy the Apache 2.0 FLUX.1-schnell checkpoint."
+  },
+  {
+    "id": "deepseek-ai/DeepSeek-R1",
+    "author": "deepseek-ai",
+    "name": "DeepSeek-R1",
+    "pipeline_tag": "text-generation",
+    "likes": 13740,
+    "downloads": 2411003,
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+    "last_synced": "2026-12-27",
+    "headline": "Open-weight reasoning powerhouse for complex engineering, math, and financial analysis.",
+    "summary": "DeepSeek-R1 pairs reinforcement-learning reasoning chains with permissive open weights, enabling US and UK teams to self-host frontier-grade analysis without per-token vendor lock-in. It excels at multi-step debugging, policy synthesis, and structured technical problem solving where auditable chain-of-thought output matters.",
+    "best_use_cases": [
+      "Automated code review, root-cause debugging, and architecture design reviews",
+      "Contract clause comparison and regulatory compliance checks for UK/US fintech",
+      "Financial modeling, SQL generation, and quantitative research memo drafting",
+      "Internal developer documentation Q&A with private VPC data residency"
+    ],
+    "pros": [
+      "Matches proprietary reasoning models on math, coding, and analytical benchmarks",
+      "MIT-licensed weights allow commercial deployment and fine-tuning",
+      "Full data residency when self-hosted inside AWS, GCP, or on-premise clusters"
+    ],
+    "limitations": [
+      "Full 671B parameter model requires substantial multi-GPU VRAM to serve at low latency",
+      "Reasoning traces add latency and token overhead for simple classification tasks"
+    ],
+    "faq_q": "Can a startup run DeepSeek-R1 cheaply without an 8xH100 cluster?",
+    "faq_a": "Yes. Most startups start with the distilled 32B or 70B variants on rented single-node GPUs or use serverless inference providers charging per token while retaining easy migration to self-hosted weights."
   },
   {
     "id": "meta-llama/Llama-3.3-70B-Instruct",

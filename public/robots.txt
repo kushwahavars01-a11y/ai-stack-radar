@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aistackradar.example/sitemap.xml
+Sitemap: https://ai-stack-radar.pages.dev/sitemap.xml
