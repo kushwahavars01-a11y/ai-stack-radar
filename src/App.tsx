@@ -4,6 +4,7 @@
  */
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { ActorsSection } from './components/ActorsSection';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { HeroSection } from './components/HeroSection';
@@ -100,6 +101,8 @@ export default function App() {
         />
 
         <RoiCalculator />
+
+        <ActorsSection />
 
         <SaasStackSection />
       </main>

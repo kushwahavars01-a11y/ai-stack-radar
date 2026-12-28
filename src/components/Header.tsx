@@ -25,6 +25,12 @@ export function Header() {
             ROI Calculator
           </a>
           <a
+            href="#actors"
+            className="whitespace-nowrap shrink-0 transition-colors hover:text-[#F1F5F9] hover:underline underline-offset-8 decoration-[#38BDF8]/70 focus-visible:outline-none focus-visible:text-[#F1F5F9]"
+          >
+            Actors
+          </a>
+          <a
             href="#saas-stack"
             className="whitespace-nowrap shrink-0 transition-colors hover:text-[#F1F5F9] hover:underline underline-offset-8 decoration-[#38BDF8]/70 focus-visible:outline-none focus-visible:text-[#F1F5F9]"
           >

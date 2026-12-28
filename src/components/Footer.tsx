@@ -17,6 +17,9 @@ export function Footer() {
             <a href="#roi-calculator" className="transition-colors hover:text-[#F1F5F9]">
               ROI Calculator
             </a>
+            <a href="#actors" className="transition-colors hover:text-[#F1F5F9]">
+              Actors
+            </a>
             <a href="#saas-stack" className="transition-colors hover:text-[#F1F5F9]">
               SaaS Stack
             </a>
